@@ -1,0 +1,14 @@
+nav{
+  /* background-color: transparent; */
+}
+main{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.loginPage{
+  width: fit-content;
+  margin: auto;
+  min-width: 300px;
+}

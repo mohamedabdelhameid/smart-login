@@ -1,0 +1,28 @@
+.loginPage{
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  min-width: 300px;
+}
+input{
+  background-color: transparent;
+  padding: 15px 0px;
+  width: 100%;
+  margin: 10px;
+  color: rgb(255, 255, 255);
+  border: none;
+  border-bottom: solid 1px green;
+  &::placeholder{
+    color: rgb(181, 181, 244);
+  }
+  &:focus{
+    outline: none;
+  }
+}
+button{
+  width: fit-content;
+  padding: 8px 30px !important;
+}
